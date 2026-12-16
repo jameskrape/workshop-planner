@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jameskbb/workshop-planner/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/workshop-planner/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
+  <a href="https://github.com/jameskrape/workshop-planner/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/workshop-planner/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&logo=opensourceinitiative&logoColor=white"></a>
-  <a href="https://jameskbb.github.io/workshop-planner/"><img alt="Try it: live app" src="https://img.shields.io/badge/Try_it-live_app-F08A24?style=for-the-badge&logo=githubpages&logoColor=white"></a>
+  <a href="https://jameskrape.github.io/workshop-planner/"><img alt="Try it: live app" src="https://img.shields.io/badge/Try_it-live_app-F08A24?style=for-the-badge&logo=githubpages&logoColor=white"></a>
   <a href="package.json"><img alt="TypeScript 5.9" src="https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
   <a href="package.json"><img alt="React 19" src="https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white"></a>
   <a href="#your-projects-stay-in-your-browser"><img alt="Runs in your browser, no account" src="https://img.shields.io/badge/Runs_in-your_browser%2C_no_account-45B97C?style=for-the-badge&logo=html5&logoColor=white"></a>
@@ -15,7 +15,7 @@
 
 Workshop Planner is a browser app for trying a garage or shop layout on paper first. Draw the room to the sixteenth of an inch, place the tools, benches, storage and car, and it tells you every clearance the layout breaks, and by how much. When a layout holds up, it gives you the order to move things in.
 
-**[Open Workshop Planner](https://jameskbb.github.io/workshop-planner/) and click Open demo.** You get a furnished two-car garage with two layouts to poke at. Nothing to install and no account; projects are saved in your own browser.
+**[Open Workshop Planner](https://jameskrape.github.io/workshop-planner/) and click Open demo.** You get a furnished two-car garage with two layouts to poke at. Nothing to install and no account; projects are saved in your own browser.
 
 ![The demo garage on the plan: a sedan, table saw, planer, benches and storage with hatched clearance zones drawn around each, and the Safety and warnings panel listing each blocked clearance with its size](docs/screenshots/plan-clearances.png)
 *The demo garage. Each tool carries its working clearances; the panel on the left lists every one that is blocked, by how much, and by what.*
@@ -111,7 +111,7 @@ Projects are saved automatically to the browser's IndexedDB and never leave the 
 You need **Node.js 22 or later** (24 recommended) and **pnpm 10 or later**.
 
 ```bash
-git clone https://github.com/jameskbb/workshop-planner.git
+git clone https://github.com/jameskrape/workshop-planner.git
 cd workshop-planner
 pnpm install
 pnpm dev              # http://localhost:5173
@@ -132,7 +132,7 @@ Open the address it prints and click **Open demo**, or **New project** for the w
 
 ### Hosting your own copy
 
-`pnpm build` produces a static `dist/` that any static host can serve; the [live app](https://jameskbb.github.io/workshop-planner/) is that build on GitHub Pages. The app routes in the URL hash and builds with a relative base, so it works from a project-site sub-path (`https://<user>.github.io/<repo>/`) with no extra configuration.
+`pnpm build` produces a static `dist/` that any static host can serve; the [live app](https://jameskrape.github.io/workshop-planner/) is that build on GitHub Pages. The app routes in the URL hash and builds with a relative base, so it works from a project-site sub-path (`https://<user>.github.io/<repo>/`) with no extra configuration.
 
 ## How it is built
 
@@ -244,7 +244,7 @@ Projects export as a portable, versioned JSON envelope (`*.workshop.json`) conta
 
 ## License and versioning
 
-MIT; see [LICENSE](LICENSE). Copyright (c) 2026 James Krape (jameskbb).
+MIT; see [LICENSE](LICENSE). Copyright (c) 2026 James Krape (jameskrape).
 
 Releases are recorded in [CHANGELOG.md](CHANGELOG.md) and numbered `MAJOR.MINOR.PATCH`: a breaking
 change to the project file format is a MAJOR bump and always ships with a migration in

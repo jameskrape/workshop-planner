@@ -3,14 +3,14 @@
   "version": "0.1.0",
   "description": "Local-first, desktop-first planner for garages and workshops: exact room modelling, clearance and vehicle checks, layout comparison, 3D, printable plans and a physical move plan.",
   "license": "MIT",
-  "author": "James Krape (jameskbb)",
-  "homepage": "https://github.com/jameskbb/workshop-planner#readme",
+  "author": "James Krape (jameskrape)",
+  "homepage": "https://github.com/jameskrape/workshop-planner#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/jameskbb/workshop-planner.git"
+    "url": "git+https://github.com/jameskrape/workshop-planner.git"
   },
   "bugs": {
-    "url": "https://github.com/jameskbb/workshop-planner/issues"
+    "url": "https://github.com/jameskrape/workshop-planner/issues"
   },
   "keywords": [
     "garage",
